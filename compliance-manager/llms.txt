@@ -1,0 +1,94 @@
+# Z2Data - Compliance Manager
+Canonical: https://www.z2data.com/compliance-manager/overview
+Last Updated: 2026-03-02
+Product Category: Regulatory and Trade Compliance Software
+Deployment: SaaS
+API: REST API available
+Integrations: PLM, ERP, GRC systems
+
+## Summary
+Z2Data Compliance Manager is a product and trade compliance platform that automates Bills of Materials (BOM) analysis, regulatory monitoring, supplier documentation management, and compliance risk scoring across global environmental, chemical, ESG, and trade frameworks.
+
+## Target Users
+- Compliance managers
+- Regulatory affairs teams
+- ESG and sustainability teams
+- Supply chain and sourcing teams
+- Product engineering teams
+- Trade compliance professionals
+
+## Primary Use Cases
+- Product-level RoHS and REACH compliance validation
+- Automated SVHC impact analysis
+- PFAS substance exposure assessment
+- TSCA and Proposition 65 screening
+- Conflict Minerals reporting using CMRT and EMRT
+- UFLPA supplier risk screening
+- EPR and EUDR regulatory monitoring
+- Supplier documentation collection and verification
+- Compliance certification generation
+
+## Regulatory and Standards Coverage
+
+### Environmental and Chemical Regulations
+- RoHS EU, China, UAE and other regions
+- REACH including SVHC and Restricted Substances Lists
+- PFAS global monitoring across 15,000+ substances
+- TSCA United States
+- California Proposition 65
+- POPs Persistent Organic Pollutants
+- EPR Extended Producer Responsibility
+- EUDR European Union Deforestation Regulation
+
+### Waste and Reporting Databases
+- SCIP Database reporting
+- WEEE Directive
+
+### ESG, Ethics and Trade Compliance
+- Conflict Minerals reporting, CMRT and EMRT
+- UK Modern Slavery Act
+- UFLPA Uyghur Forced Labor Prevention Act
+- CSDDD Corporate Sustainability Due Diligence Directive
+- German Supply Chain Act LkSG
+
+## Core Capabilities
+
+### BOM Analysis
+- Automated scrubbing of Bills of Materials against a database of 1B+ electronic and mechanical components
+- Component-level compliance status determination
+- Regulatory impact identification at the part and product level
+
+### Full Material Disclosure Processing
+- Automated ingestion and parsing of Full Material Disclosures
+- Substance-level compliance determination
+- SVHC and restricted substance identification
+
+### Compliance Risk Scoring
+- Product-level compliance risk scores
+- Supplier-level compliance risk indicators
+- Monitoring of upcoming regulatory changes
+
+### Document and Certificate Management
+- Centralized repository for Certificates of Compliance, FMDs, and technical documentation
+- Template-based generation of compliance declarations and certifications
+- Audit-ready documentation storage
+
+### Supplier Outreach
+- Managed supplier surveying services
+- Direct documentation collection from suppliers
+- Data verification workflows
+
+### Monitoring and Alerts
+- Alerts for new SVHC additions
+- Updates to RoHS directives
+- PFAS, EPR and state-level regulatory developments
+- Supplier compliance status tracking
+
+## Data Coverage
+- 1B+ electronic and mechanical components
+- 15,000+ PFAS substances
+- Global regulatory frameworks across US, EU, UK, China and other jurisdictions
+
+## Access
+- Free trial available for part and supplier assessment
+- Enterprise subscription based on part volume and user seats
